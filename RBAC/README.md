@@ -166,6 +166,11 @@ kubectl auth can-i create deployment -n apache-namespace --as=apache-user
 kubectl auth can-i get pods -n apache-namespace --as=apache-user
 kubectl auth can-i delete service -n apache-namespace --as=apache-user
 ```
+
+```bash
+kubectl auth whoami
+
+```
 #
 **To test denial of permissions outside the namespace:**
 ```bash
